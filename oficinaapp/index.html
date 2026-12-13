@@ -167,6 +167,21 @@
   .plano .preco{font-family:var(--font-head);font-size:1.6rem;font-weight:700;letter-spacing:-.02em}
   .plano ul{margin:0;padding-left:18px;color:var(--muted);font-size:.93rem;display:flex;flex-direction:column;gap:6px;flex:1}
   .plano .btn{justify-content:center}
+  .passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:28px}
+  .passo{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2);padding:22px}
+  .passo .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--font-head);font-weight:700}
+  .passo h3{font-family:var(--font-head);font-size:1.05rem;margin:14px 0 6px}
+  .passo p{margin:0;color:var(--muted);font-size:.93rem}
+  .passo code{font-size:.85em}
+  .versoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:16px}
+  .versao{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2);padding:24px;display:flex;flex-direction:column;gap:10px}
+  .versao.destaque{border-color:var(--accent);outline:1px solid var(--accent)}
+  .versao h3{font-family:var(--font-head);font-size:1.25rem;margin:0}
+  .versao p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+  .versao .btn{justify-content:center;margin-top:8px}
+  .aviso-baixar{background:var(--accent);color:var(--accent-ink);border-radius:var(--r-2);padding:20px 24px;margin-top:16px}
+  .aviso-baixar p{margin:0 0 8px;font-size:.95rem}
+  .aviso-baixar p:last-child{margin-bottom:0}
   .nota{color:var(--muted);font-size:.88rem;margin-top:18px}
   details{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2);padding:16px 20px;margin-top:12px}
   details summary{cursor:pointer;font-family:var(--font-head);font-weight:600}
@@ -279,14 +294,26 @@
   <section class="block" id="baixar" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
-        <h2>Baixar para Windows</h2>
-        <p>Duas versões, que podem ficar instaladas juntas no mesmo computador sem se misturar. Instalam com dois cliques e um Enter, sem precisar de Python.</p>
+        <span class="eyebrow">Como baixar</span>
+        <h2>Comece em três passos</h2>
+        <p>Não precisa de Python nem de conhecimento técnico. Baixe, instale com dois cliques e o OficinaApp cuida do resto.</p>
       </div>
-      <div class="planos">
-        <div class="plano destaque"><h3>Versão DEMO · comece por aqui</h3><div class="preco">Para conhecer</div><ul><li>Já vem com uma oficina de exemplo: clientes, peças e O.S. em todas as situações</li><li>Entre como administrador, atendente ou técnico com um clique na tela de entrada</li><li>Atalho <b>OficinaApp DEMO</b> e faixa “Demonstração” no topo</li><li>Dados fictícios: não use para trabalho real</li></ul><a class="btn btn-primary" href="download/OficinaApp-Windows-DEMO.zip" download>Baixar a DEMO</a></div>
-        <div class="plano"><h3>Versão oficial</h3><div class="preco">Para usar</div><ul><li>Começa vazia: cadastre a sua empresa, clientes e O.S.</li><li>Atalho <b>OficinaApp</b> na Área de Trabalho</li><li>15 dias grátis; depois, licença no seu CPF/CNPJ</li><li>Atualizar: instale a nova por cima, seus dados ficam</li></ul><a class="btn" href="download/OficinaApp-Windows.zip" download>Baixar a versão oficial</a></div>
+      <div class="passos">
+        <div class="passo"><span class="num">1</span><h3>Baixe o programa</h3><p>O download começa na hora: um único arquivo <code>.zip</code> (~18 MB).</p></div>
+        <div class="passo"><span class="num">2</span><h3>Extraia e dê dois cliques</h3><p>Botão direito no <code>.zip</code> → <b>Extrair tudo</b> (numa pasta nova). Depois, dois cliques em <code>Instalar.bat</code> e um Enter.</p></div>
+        <div class="passo"><span class="num">3</span><h3>Abra pelo atalho</h3><p>O sistema abre sozinho no navegador e fica um atalho na Área de Trabalho. Na demonstração, é só clicar num perfil para entrar.</p></div>
       </div>
-      <p class="nota">Windows 10/11 · 18 MB cada · versão 13/12/2026 · depois de baixar: botão direito no .zip &gt; Extrair tudo (numa pasta nova) &gt; dois cliques em Instalar.bat.</p>
+      <div class="versoes">
+        <div class="versao destaque"><h3>Versão de demonstração</h3><p>Abre com uma oficina de exemplo (clientes, peças e O.S. em todas as situações) para você experimentar sem compromisso. Entre como administrador, atendente ou técnico com um clique.</p><a class="btn btn-primary" href="download/OficinaApp-Windows-DEMO.zip" download>⬇ Baixar a demonstração</a></div>
+        <div class="versao"><h3>Aplicativo completo</h3><p>A versão para usar no dia a dia, com os seus próprios dados. 15 dias grátis; depois, licença no seu CPF/CNPJ.</p><a class="btn" href="download/OficinaApp-Windows.zip" download>⬇ Baixar o aplicativo</a></div>
+      </div>
+      <div class="aviso-baixar" role="note">
+        <p><b>⚠️ Primeira vez? Leia rapidinho:</b></p>
+        <p>📥 <b>Arquivo .zip (~18 MB):</b> se o navegador perguntar se quer manter o arquivo, clique em <b>Manter</b>.</p>
+        <p>🛡️ <b>Aviso azul do Windows</b> (“O Windows protegeu o computador”): <b>não é vírus</b>. Clique em <b>Mais informações → Executar assim mesmo</b>.</p>
+        <p>🚫 <b>Para o aviso nem aparecer:</b> antes de extrair, botão direito no .zip → <b>Propriedades</b> → marque <b>Desbloquear</b> → <b>OK</b>.</p>
+        <p>💻 <b>Requisito:</b> Windows 10 ou 11 atualizado. As duas versões podem ficar instaladas juntas, sem se misturar.</p>
+      </div>
     </div>
   </section>
 
