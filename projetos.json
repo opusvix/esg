@@ -67,6 +67,30 @@
         "site": "https://opusvix.github.io/controle-de-veiculos/",
         "github": "https://github.com/opusvix/controle-de-veiculos"
       }
+    },
+    {
+      "nome": "Pesquisa de Preços",
+      "repo": "opusvix/pesquisa-precos",
+      "icone": "moeda",
+      "status": "ok",
+      "destaque": true,
+      "imagem": "assets/projetos/pesquisa-de-precos/comparador.webp",
+      "alt": "Comparador do Pesquisa de Preços com o melhor preço por comprimido de cada remédio",
+      "resumo": "Compara o preço de cada produto entre as lojas, sempre por unidade, e mostra onde comprar mais barato.",
+      "problema": "Descobrir onde um remédio de uso contínuo está mais barato exige olhar vários sites e comparar caixas de tamanhos diferentes, e a planilha logo fica desatualizada.",
+      "solucao": "App web instalável no computador e no celular, com login da família: guarda o preço de cada loja, compara o valor por comprimido, junta marca e genérico em grupos e aponta o que está desatualizado.",
+      "resultado": "Na pesquisa real, escolher a loja certa economiza de 31% a 69% por comprimido, conforme o remédio. Cada preço guarda quem lançou e quando.",
+      "tags": [
+        "PWA",
+        "Supabase",
+        "JavaScript",
+        "Painel"
+      ],
+      "links": {
+        "app": "https://opusvix.github.io/pesquisa-precos/demo/",
+        "site": "https://opusvix.github.io/pesquisa-precos/manual/",
+        "github": "https://github.com/opusvix/pesquisa-precos"
+      }
     }
   ]
 }
