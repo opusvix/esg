@@ -190,6 +190,25 @@
   details p{color:var(--muted);margin:10px 0 0}
   .voltar{font-size:.9rem;color:var(--muted);text-decoration:none}
   .voltar:hover{color:var(--fg)}
+  /* Janelas: vídeo e chave de licença */
+  dialog.janela{border:1px solid var(--border);border-radius:var(--r-3);background:var(--surface);color:var(--fg);padding:0;max-width:min(920px,94vw);width:100%;box-shadow:var(--shadow)}
+  dialog.janela::backdrop{background:rgba(0,0,0,.66)}
+  dialog.janela .topo-j{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--border)}
+  dialog.janela h3{font-family:var(--font-head);margin:0;font-size:1.05rem}
+  dialog.janela .fechar{background:none;border:1px solid var(--border);color:var(--fg);border-radius:var(--r-pill);width:34px;height:34px;cursor:pointer;font-size:1rem}
+  dialog.janela .fechar:hover{border-color:var(--accent)}
+  dialog.janela video{display:block;width:100%;height:auto;background:#000;border-radius:0 0 var(--r-3) var(--r-3)}
+  dialog.janela.chave{max-width:540px}
+  dialog.janela .corpo{padding:18px;display:flex;flex-direction:column;gap:12px}
+  dialog.janela .corpo p{margin:0;color:var(--muted);font-size:.93rem}
+  dialog.janela textarea{width:100%;min-height:96px;box-sizing:border-box;background:var(--surface-2);color:var(--fg);border:1px solid var(--border);border-radius:var(--r-1);padding:10px;font:500 .8rem/1.4 ui-monospace,Consolas,monospace;resize:vertical}
+  dialog.janela textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+  dialog.janela .linha-j{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  dialog.janela .msg{font-size:.9rem;font-weight:500;min-height:1.2em}
+  dialog.janela .msg.erro{color:#ef6b6b}
+  dialog.janela .msg.ok{color:var(--ok)}
+  dialog.janela .sem-chave{border-top:1px solid var(--border);padding-top:12px}
+  dialog.janela .sem-chave a{color:var(--accent-2);font-weight:600}
 </style>
 </head>
 <body>
@@ -219,13 +238,13 @@
       <h1>Da entrada do equipamento à <em>entrega assinada</em></h1>
       <p>O OficinaApp organiza a Ordem de Serviço inteira: abertura, avaliação, orçamento aprovado pelo cliente no celular, peças do estoque, execução e comprovante em PDF.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="mailto:esgprojetos26@gmail.com?subject=OficinaApp%20-%20quero%20uma%20demonstra%C3%A7%C3%A3o" data-goatcounter-click="email-oficina-demo-topo" data-goatcounter-title="E-mail: Oficina demonstração (topo)">Pedir demonstração</a>
-        <a class="btn" href="https://wa.me/5527992226267?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20OficinaApp" target="_blank" rel="noopener" data-goatcounter-click="whatsapp-oficina-topo" data-goatcounter-title="WhatsApp: Oficina (topo)">WhatsApp</a>
+        <button type="button" class="btn btn-primary" data-abre="dlg-video" data-goatcounter-click="video-oficina-topo" data-goatcounter-title="Vídeo Demo: Oficina (topo)">▶ Vídeo Demo</button>
         <a class="btn" href="https://opusvix.pythonanywhere.com" target="_blank" rel="noopener">Testar online</a>
         <a class="btn" href="#baixar">Baixar para Windows</a>
         <a class="btn" href="#como-funciona">Ver como funciona</a>
+        <a class="btn" href="https://wa.me/5527992226267?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20OficinaApp" target="_blank" rel="noopener" data-goatcounter-click="whatsapp-oficina-topo" data-goatcounter-title="WhatsApp: Oficina (topo)">WhatsApp</a>
       </div>
-      <p class="nota">Windows 10/11 · versão 15/12/2026 · duas opções: a <b>oficial</b>, vazia para o seu uso, e a <b>DEMO</b>, já com dados de exemplo para conhecer · 15 dias grátis para avaliar</p>
+      <p class="nota">Windows 10/11 · versão 20/12/2026 · duas opções: a <b>Versão Teste</b>, já com dados de exemplo, grátis por 30 dias, e o <b>Aplicativo completo</b>, vazio para o seu uso, com a chave de licença</p>
     </div>
   </section>
 
@@ -277,7 +296,7 @@
         <h2 style="margin-bottom:14px">Como funciona a licença</h2>
         <p>Cada cópia do OficinaApp é licenciada para <b>um CPF ou CNPJ</b>. Ao contratar, você recebe um arquivo de licença emitido pela ESG e instala em <i>Cadastros › Empresa</i>. A conferência é feita no seu computador, <b>sem precisar de internet</b>.</p>
         <div class="about-grid">
-          <div><h4>Teste antes de contratar</h4><ul><li>Baixe e instale no seu Windows</li><li>15 dias com tudo liberado</li><li>Depois, instale a licença e continue com os mesmos dados</li></ul></div>
+          <div><h4>Teste antes de contratar</h4><ul><li>Baixe a Versão Teste e instale no seu Windows</li><li>30 dias com tudo liberado, numa oficina de exemplo</li><li>Contratou? Baixe o Aplicativo completo com a sua chave</li></ul></div>
           <div><h4>Seus dados são seus</h4><ul><li>Ficam no seu computador</li><li>Backup em um clique, a qualquer hora</li><li>Nada é enviado para a ESG</li></ul></div>
           <div><h4>Se a licença vencer</h4><ul><li>15 dias de carência com aviso</li><li>Depois, modo somente leitura</li><li>Consulta e backup continuam liberados</li></ul></div>
           <div><h4>Renovação</h4><ul><li>A ESG envia um novo arquivo</li><li>Instalou, voltou a gravar na hora</li><li>Sem reinstalar nem perder nada</li></ul></div>
@@ -296,11 +315,11 @@
       <div class="passos">
         <div class="passo"><span class="num">1</span><h3>Baixe o programa</h3><p>O download começa na hora: um único arquivo <code>.zip</code> (~18 MB).</p></div>
         <div class="passo"><span class="num">2</span><h3>Extraia e dê dois cliques</h3><p>Botão direito no <code>.zip</code> → <b>Extrair tudo</b> (numa pasta nova). Depois, dois cliques em <code>Instalar.bat</code> e um Enter.</p></div>
-        <div class="passo"><span class="num">3</span><h3>Abra pelo atalho</h3><p>O sistema abre sozinho no navegador e fica um atalho na Área de Trabalho. Na demonstração, é só clicar num perfil para entrar.</p></div>
+        <div class="passo"><span class="num">3</span><h3>Abra pelo atalho</h3><p>O sistema abre sozinho no navegador e fica um atalho na Área de Trabalho. Na Versão Teste, é só clicar num perfil para entrar.</p></div>
       </div>
       <div class="versoes">
-        <div class="versao destaque"><h3>Versão de demonstração</h3><p>Abre com uma oficina de exemplo (clientes, peças e O.S. em todas as situações) para você experimentar sem compromisso. Entre como administrador, atendente ou técnico com um clique.</p><a class="btn btn-primary" href="download/OficinaApp-Windows-DEMO.zip" download>⬇ Baixar a demonstração</a></div>
-        <div class="versao"><h3>Aplicativo completo</h3><p>A versão para usar no dia a dia, com os seus próprios dados. 15 dias grátis; depois, licença no seu CPF/CNPJ.</p><a class="btn" href="download/OficinaApp-Windows.zip" download>⬇ Baixar o aplicativo</a></div>
+        <div class="versao destaque" id="versao-teste"><h3>Versão Teste</h3><p>Abre com uma oficina de exemplo (clientes, peças e O.S. em todas as situações) para você experimentar sem compromisso. Entre como administrador, atendente ou técnico com um clique. <b>30 dias de uso</b> a partir da instalação.</p><a class="btn btn-primary" href="download/OficinaApp-Windows-TESTE.zip" download data-goatcounter-click="download-oficina-teste" data-goatcounter-title="Download: Oficina Versão Teste">⬇ Baixar a Versão Teste</a></div>
+        <div class="versao"><h3>Aplicativo completo</h3><p>A versão para usar no dia a dia, com os seus próprios dados. Para baixar, informe a <b>chave de licença</b> (arquivo <code>.lic</code>) que a ESG enviou para o seu CPF/CNPJ.</p><button type="button" class="btn" data-abre="dlg-chave">🔑 Baixar o aplicativo</button></div>
       </div>
       <div class="aviso-baixar" role="note">
         <p><b>⚠️ Primeira vez? Leia rapidinho:</b></p>
@@ -341,13 +360,13 @@
     <div class="wrap">
       <div class="contact">
         <h2>Quer ver funcionando?</h2>
-        <p>Experimente a demonstração online agora (acesso de teste na própria tela de login), baixe a versão DEMO com uma oficina de exemplo, instale a versão oficial e use 15 dias sem pagar, ou peça uma conversa rápida com os dados da sua assistência.</p>
+        <p>Assista ao vídeo de 1 minuto, teste online agora (acesso na própria tela de login), baixe a Versão Teste com uma oficina de exemplo e use 30 dias sem pagar, ou peça uma conversa rápida com os dados da sua assistência.</p>
         <div class="actions">
+          <button type="button" class="btn btn-primary" data-abre="dlg-video" data-goatcounter-click="video-oficina-final" data-goatcounter-title="Vídeo Demo: Oficina (final)">▶ Vídeo Demo</button>
           <a class="btn" href="https://opusvix.pythonanywhere.com" target="_blank" rel="noopener">Testar online</a>
           <a class="btn" href="#baixar">Baixar para Windows</a>
-          <a class="btn btn-primary" href="mailto:esgprojetos26@gmail.com?subject=OficinaApp%20-%20quero%20uma%20demonstra%C3%A7%C3%A3o" data-goatcounter-click="email-oficina-demo-final" data-goatcounter-title="E-mail: Oficina demonstração (final)">Pedir demonstração</a>
-          <a class="btn" href="https://wa.me/5527992226267?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20OficinaApp" target="_blank" rel="noopener" data-goatcounter-click="whatsapp-oficina-final" data-goatcounter-title="WhatsApp: Oficina (final)">WhatsApp</a>
           <a class="btn" href="../">Outros aplicativos</a>
+          <a class="btn" href="https://wa.me/5527992226267?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20OficinaApp" target="_blank" rel="noopener" data-goatcounter-click="whatsapp-oficina-final" data-goatcounter-title="WhatsApp: Oficina (final)">WhatsApp</a>
         </div>
       </div>
     </div>
@@ -360,6 +379,26 @@
     <span>Publicado no GitHub Pages · <a href="https://github.com/opusvix/esg" target="_blank" rel="noopener">github.com/opusvix/esg</a></span>
   </footer>
 </div>
+
+<dialog class="janela" id="dlg-video" aria-labelledby="dlg-video-t">
+  <div class="topo-j"><h3 id="dlg-video-t">OficinaApp em 1 minuto</h3><button type="button" class="fechar" data-fecha aria-label="Fechar">✕</button></div>
+  <video id="video-demo" controls playsinline muted preload="none" poster="video/oficinaapp-demo.jpg">
+    <source src="video/oficinaapp-demo.mp4" type="video/mp4">
+    Seu navegador não toca vídeo. <a href="video/oficinaapp-demo.mp4">Baixe o vídeo</a>.
+  </video>
+</dialog>
+
+<dialog class="janela chave" id="dlg-chave" aria-labelledby="dlg-chave-t">
+  <div class="topo-j"><h3 id="dlg-chave-t">🔑 Chave de licença</h3><button type="button" class="fechar" data-fecha aria-label="Fechar">✕</button></div>
+  <div class="corpo">
+    <p>Escolha o arquivo <code>.lic</code> que a ESG enviou, ou cole o conteúdo dele abaixo. A conferência é feita aqui no seu navegador; nada é enviado.</p>
+    <div class="linha-j"><input type="file" id="chave-arquivo" accept=".lic,.txt"></div>
+    <textarea id="chave-texto" placeholder="OFICINAAPP-LICENCA-1&#10;...&#10;..." aria-label="Conteúdo da chave de licença"></textarea>
+    <div class="linha-j"><button type="button" class="btn btn-primary" id="chave-conferir">Conferir e baixar</button></div>
+    <div class="msg" id="chave-msg" role="status" aria-live="polite"></div>
+    <p class="sem-chave">Ainda não tem a chave? <a href="#versao-teste" id="ir-teste">Baixe a Versão Teste</a> e use 30 dias grátis, ou fale com a ESG para contratar.</p>
+  </div>
+</dialog>
 
 <script>
   document.getElementById("ano").textContent = new Date().getFullYear();
@@ -378,6 +417,52 @@
     root.setAttribute("data-theme",novo);
     try{ localStorage.setItem("esg-tema",novo); }catch(e){}
     pinta();
+  });
+  // Janelas (vídeo e chave)
+  document.querySelectorAll("[data-abre]").forEach(b=>b.addEventListener("click",()=>{
+    const d=document.getElementById(b.dataset.abre); d.showModal();
+    if(d.id==="dlg-video"){ const v=document.getElementById("video-demo"); v.currentTime=0; v.play().catch(()=>{}); }
+  }));
+  document.querySelectorAll("dialog.janela").forEach(d=>{
+    d.querySelectorAll("[data-fecha]").forEach(b=>b.addEventListener("click",()=>d.close()));
+    d.addEventListener("click",e=>{ if(e.target===d) d.close(); });
+    d.addEventListener("close",()=>{ const v=d.querySelector("video"); if(v) v.pause(); });
+  });
+
+  // Chave de licença: mesma conferência do app (assinatura Ed25519 da ESG)
+  const CHAVE_PUBLICA="X/kJnRdwj/AW3X7JWZz2rMiofbJG/0QDCxOi8pV6EKQ=";
+  const ZIP_COMPLETO="download/OficinaApp-Windows.zip";
+  const msg=document.getElementById("chave-msg");
+  function aviso(t,tipo){ msg.textContent=t; msg.className="msg "+(tipo||""); }
+  function b64(s){ const bin=atob(s); const u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); return u; }
+  document.getElementById("chave-arquivo").addEventListener("change",async e=>{
+    const f=e.target.files[0]; if(!f) return;
+    if(f.size>16384){ aviso("Arquivo grande demais para ser uma chave.","erro"); return; }
+    document.getElementById("chave-texto").value=await f.text(); aviso("");
+  });
+  document.getElementById("ir-teste").addEventListener("click",()=>document.getElementById("dlg-chave").close());
+  async function conferir(texto){
+    const l=texto.trim().split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+    if(l.length!==3||l[0]!=="OFICINAAPP-LICENCA-1") return {ok:false,m:"Isto não é uma chave do OficinaApp. Confira se colou o arquivo .lic inteiro."};
+    let bruto,assin,dados;
+    try{ bruto=b64(l[1]); assin=b64(l[2]); dados=JSON.parse(new TextDecoder().decode(bruto)); }
+    catch(e){ return {ok:false,m:"Chave danificada: o conteúdo foi cortado ou alterado."}; }
+    if(dados.produto!=="OficinaApp") return {ok:false,m:"Esta chave não é do OficinaApp."};
+    try{
+      const k=await crypto.subtle.importKey("raw",b64(CHAVE_PUBLICA),{name:"Ed25519"},false,["verify"]);
+      if(!await crypto.subtle.verify({name:"Ed25519"},k,assin,bruto)) return {ok:false,m:"Chave inválida: não foi emitida pela ESG ou foi alterada."};
+    }catch(e){ /* navegador antigo sem Ed25519: o app confere a assinatura na instalação */ }
+    if(dados.valida_ate){
+      const fim=new Date(dados.valida_ate+"T23:59:59"); fim.setDate(fim.getDate()+15);
+      if(new Date()>fim) return {ok:false,m:"Esta licença venceu. Fale com a ESG para renovar."};
+    }
+    return {ok:true,m:"Chave conferida"+(dados.razao?" ("+dados.razao+")":"")+". O download vai começar."};
+  }
+  document.getElementById("chave-conferir").addEventListener("click",async()=>{
+    const t=document.getElementById("chave-texto").value;
+    if(!t.trim()){ aviso("Escolha o arquivo .lic ou cole a chave. Sem chave? Use a Versão Teste.","erro"); return; }
+    const r=await conferir(t); aviso(r.m,r.ok?"ok":"erro");
+    if(r.ok){ const a=document.createElement("a"); a.href=ZIP_COMPLETO; a.download=""; document.body.appendChild(a); a.click(); a.remove(); }
   });
 </script>
 <!-- GoatCounter: conta visitas sem cookies (painel: https://esgprojetos.goatcounter.com) -->
